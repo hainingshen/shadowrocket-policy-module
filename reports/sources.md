@@ -18,7 +18,7 @@ This report is generated from `config/sources.json` by `scripts/update_rules.py`
 | ChinaIM | blackmatrix7 Shadowrocket Tencent | 25 | 25 | 25 | https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Tencent/Tencent.list |
 | ChinaIM | blackmatrix7 Shadowrocket ByteDance | 372 | 372 | 372 | https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/ByteDance/ByteDance.list |
 | ChinaIM | ACL4SSR WeChat | 21 | 21 | 0 | https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Wechat.list |
-| ChinaIM | ACL4SSR Tencent | 19 | 19 | 0 | https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Tencent.list |
+| ChinaIM | ACL4SSR Tencent | 20 | 20 | 0 | https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Tencent.list |
 | ChinaIM | ACL4SSR ByteDance | 44 | 44 | 1 | https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/ByteDance.list |
 | General | blackmatrix7 Shadowrocket Proxy domain-set | 6859 | 6859 | 6859 | https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Proxy/Proxy_Domain.list |
 | General | blackmatrix7 Shadowrocket Proxy | 134 | 134 | 134 | https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Proxy/Proxy.list |
