@@ -7127,6 +7127,7 @@ DOMAIN-SUFFIX,blogspot.tw
 DOMAIN-SUFFIX,blogspot.ug
 DOMAIN-SUFFIX,bloomberg.cn
 DOMAIN-SUFFIX,bsky.chat
+DOMAIN-SUFFIX,buygpt.pro
 DOMAIN-SUFFIX,caoporn.us
 DOMAIN-SUFFIX,casino.williamhill.com
 DOMAIN-SUFFIX,cbs.ntu.edu.tw
@@ -7162,6 +7163,7 @@ DOMAIN-SUFFIX,cn.theaustralian.com.au
 DOMAIN-SUFFIX,cnbbnews.wordpress.com
 DOMAIN-SUFFIX,cnnews.chosun.com
 DOMAIN-SUFFIX,co.ng.mil
+DOMAIN-SUFFIX,cohere.com
 DOMAIN-SUFFIX,connect.facebook.net
 DOMAIN-SUFFIX,contests.twilio.com
 DOMAIN-SUFFIX,copilot.microsoft.com
@@ -7736,7 +7738,7 @@ DOMAIN-SUFFIX,zhengjian.org
 DOMAIN-SUFFIX,zhengwunet.org
 DOMAIN-SUFFIX,zhuichaguoji.org
 DOMAIN-SUFFIX,zmw.cn
-# Source count after policy-level dedupe: 734
+# Source count after policy-level dedupe: 736
 
 # Source: Loyalsoldier GreatFire domains
 # URL: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/greatfire.txt
