@@ -202,6 +202,7 @@ DOMAIN,music.youtube.com,YouTube
 DOMAIN,youtubei.googleapis.com,YouTube
 DOMAIN,yt3.ggpht.com,YouTube
 DOMAIN,yt3.googleusercontent.com,YouTube
+DOMAIN-SUFFIX,youtube-3rd-party.com,YouTube
 DOMAIN-SUFFIX,ads.youtube.com,YouTube
 
 # netflix.list -> Netflix

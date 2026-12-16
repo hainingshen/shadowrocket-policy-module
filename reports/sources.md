@@ -7,7 +7,7 @@ This report is generated from `config/sources.json` by `scripts/update_rules.py`
 | YouTube | blackmatrix7 Shadowrocket YouTube | 190 | 190 | 190 | https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/YouTube/YouTube.list |
 | YouTube | blackmatrix7 Shadowrocket YouTubeMusic | 5 | 5 | 1 | https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/YouTubeMusic/YouTubeMusic.list |
 | YouTube | ACL4SSR YouTube | 14 | 14 | 2 | https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/YouTube.list |
-| YouTube | MetaCubeX geosite YouTube | 178 | 178 | 2 | https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list |
+| YouTube | MetaCubeX geosite YouTube | 179 | 179 | 3 | https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list |
 | Netflix | MetaCubeX geosite Netflix | 24 | 24 | 24 | https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.list |
 | Netflix | MetaCubeX geoip Netflix | 122 | 122 | 122 | https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.list |
 | Netflix | blackmatrix7 Shadowrocket Netflix domains | 1157 | 34 | 10 | https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Netflix/Netflix.list |

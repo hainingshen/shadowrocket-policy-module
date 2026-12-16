@@ -209,5 +209,6 @@ DOMAIN,yt3.ggpht.com
 # Source: MetaCubeX geosite YouTube
 # URL: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list
 DOMAIN,yt3.googleusercontent.com
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,ads.youtube.com
-# Source count after policy-level dedupe: 2
+# Source count after policy-level dedupe: 3
