@@ -7519,6 +7519,7 @@ DOMAIN-SUFFIX,minghuiyw.wordpress.com
 DOMAIN-SUFFIX,mjlsh.usc.cuhk.edu.hk
 DOMAIN-SUFFIX,mmaaxx.com
 DOMAIN-SUFFIX,mo.nightlife141.com
+DOMAIN-SUFFIX,mobilism.org
 DOMAIN-SUFFIX,moneynet.com.tw
 DOMAIN-SUFFIX,music.amazon.com
 DOMAIN-SUFFIX,my-formosa.com.tw
@@ -7738,7 +7739,7 @@ DOMAIN-SUFFIX,zhengjian.org
 DOMAIN-SUFFIX,zhengwunet.org
 DOMAIN-SUFFIX,zhuichaguoji.org
 DOMAIN-SUFFIX,zmw.cn
-# Source count after policy-level dedupe: 736
+# Source count after policy-level dedupe: 737
 
 # Source: Loyalsoldier GreatFire domains
 # URL: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/greatfire.txt
