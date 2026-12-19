@@ -7187,6 +7187,7 @@ DOMAIN-SUFFIX,dropboxusercontent.com
 DOMAIN-SUFFIX,duck.ai
 DOMAIN-SUFFIX,dynupdate.no-ip.com
 DOMAIN-SUFFIX,ebook.hyread.com.tw
+DOMAIN-SUFFIX,ehgt.org
 DOMAIN-SUFFIX,en.favotter.net
 DOMAIN-SUFFIX,epochtimes.com
 DOMAIN-SUFFIX,epochweekly.com
@@ -7491,6 +7492,7 @@ DOMAIN-SUFFIX,investigating.wordpress.com
 DOMAIN-SUFFIX,ipfs.4everland.io
 DOMAIN-SUFFIX,isc.sans.edu
 DOMAIN-SUFFIX,issues.chromium.org
+DOMAIN-SUFFIX,itsacg.com
 DOMAIN-SUFFIX,jmsc.hku.hk
 DOMAIN-SUFFIX,jobnewera.wordpress.com
 DOMAIN-SUFFIX,jpl.nasa.gov
@@ -7533,6 +7535,7 @@ DOMAIN-SUFFIX,news.seehua.com
 DOMAIN-SUFFIX,news.tvbs.com.tw
 DOMAIN-SUFFIX,news.ycombinator.com
 DOMAIN-SUFFIX,nextapple.com
+DOMAIN-SUFFIX,nhentai.com
 DOMAIN-SUFFIX,nic.cz.cc
 DOMAIN-SUFFIX,nikke.hotcool.tw
 DOMAIN-SUFFIX,ntdtv.com
@@ -7739,7 +7742,7 @@ DOMAIN-SUFFIX,zhengjian.org
 DOMAIN-SUFFIX,zhengwunet.org
 DOMAIN-SUFFIX,zhuichaguoji.org
 DOMAIN-SUFFIX,zmw.cn
-# Source count after policy-level dedupe: 737
+# Source count after policy-level dedupe: 740
 
 # Source: Loyalsoldier GreatFire domains
 # URL: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/greatfire.txt
